@@ -26,8 +26,6 @@ This project demonstrates an end-to-end data pipeline for analyzing wind turbine
 - High temperature leads to turbine failure
 - Failure data shows imbalance
 
-## 📸 Screenshots
-(Add your images here)
 
 ## 🔮 Future Improvements
 - Machine Learning model for failure prediction
